@@ -2,7 +2,7 @@
 
 
 <p align="center">
-  <img src="Quantum_headfig.png" width="600">
+  <img src="Quantum_headfig.png" width="400">
 </p>
 
 # Paper and research artefacts 
@@ -21,5 +21,5 @@ Artefacts related to the paper "What Does It Mean for a Quantum Particle to Esca
 </ul>
 
 <p align="center">
-  <img src="Transport_Spacetime_Preview_v001.gif" width="600">
+  <img src="Transport_Spacetime_Preview_v001.gif" width="800">
 </p>

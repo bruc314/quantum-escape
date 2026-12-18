@@ -3,7 +3,7 @@ What Does It Mean for a Quantum Particle to Escape?
 
 
 <p align="center">
-  <img src="Quantum_headfig.png" width="200">
+  <img src="Quantum_headfig.png" width="600">
 </p>
 
 # Proofs of the Shear-Free Conjecture

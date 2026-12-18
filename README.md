@@ -15,9 +15,9 @@ Artefacts related to the paper "What Does It Mean for a Quantum Particle to Esca
 
 # Lean Proofs 
 <ul>
-  <li><a href="quantum-escape-I-public.zip"> Proof of theorem I (zip) </a></li>
-  <li><a href="quantum-escape-II-public.zip"> Proof of theorem II (zip) </a></li>
-  <li><a href="quantum-escape-III-public.zip">Proof of theorem III (zip) </a></li>
+  <li><a href="quantum-escape-I-public.zip"> Lean proof of theorem I (zip) </a></li>
+  <li><a href="quantum-escape-II-public.zip"> Lean proof of theorem II (zip) </a></li>
+  <li><a href="quantum-escape-III-public.zip"> Lean proof of theorem III (zip) </a></li>
 </ul>
 
 <p align="center">

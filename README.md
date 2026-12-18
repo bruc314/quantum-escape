@@ -19,3 +19,7 @@ Artefacts related to the paper "What Does It Mean for a Quantum Particle to Esca
   <li><a href="quantum-escape-II-public.zip"> Proof of theorem II (zip) </a></li>
   <li><a href="quantum-escape-III-public.zip">Proof of theorem III (zip) </a></li>
 </ul>
+
+<p align="center">
+  <img src="Transport_Spacetime_Preview_v001.gif" width="600">
+</p>

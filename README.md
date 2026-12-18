@@ -6,7 +6,7 @@
 </p>
 
 # Paper and research artefacts 
-Artefacts related to the paper "What Does It Mean for a Quantum Particle to Escape?" by Bruce A. Bassett (18 December 2026):  
+Artefacts for "What Does It Mean for a Quantum Particle to Escape?" by Bruce A. Bassett (18 December 2026):  
 <ul>
   <li><a href="What_Does_It_Mean_for_a_Quantum_Particle_to_Escape_FINAL.pdf">Paper: What Does It Mean for a Quantum Particle to Escape? (pdf)</a></li>
   <li><a href = "Quantum_Transport_Research_Artefacts_v002.zip"> Research code artefacts (zip)</a> </li>

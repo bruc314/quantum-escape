@@ -11,6 +11,7 @@ Artefacts for "What Does It Mean for a Quantum Particle to Escape?" by Bruce A. 
   <li><a href="What_Does_It_Mean_for_a_Quantum_Particle_to_Escape_FINAL.pdf">Paper (pdf)</a></li>
   <li> Hexagon preprint - https://hexagonmath.org/2612.05921v1 </li>
   <li><a href = "Quantum_Transport_Research_Artefacts_v003.zip"> Research code artefacts (zip)</a> </li>
+  <li> [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25394544.svg)](https://doi.org/10.5281/zenodo.25394544)</li>
 </ul>
 
 

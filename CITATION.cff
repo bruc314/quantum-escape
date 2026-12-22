@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper. For computational results, also identify the research artefacts edition or the exact Lean archive used."
+type: software
+title: "What Does It Mean for a Quantum Particle to Escape? — Numerical code and Lean proofs"
+authors:
+  - family-names: Bassett
+    given-names: Bruce A.
+    orcid: "https://orcid.org/0000-0001-7700-1069"
+repository-code: "https://github.com/bruc314/quantum-escape"
+keywords:
+  - quantum transport
+  - Anderson localization
+  - random Schrödinger operators
+  - quantum diffusion
+  - Lean 4
+preferred-citation:
+  type: report
+  title: "What Does It Mean for a Quantum Particle to Escape?"
+  authors:
+    - family-names: Bassett
+      given-names: Bruce A.
+      orcid: "https://orcid.org/0000-0001-7700-1069"
+  year: 2026
+  institution:
+    name: Hexagon
+  number: "2612.05921v1"
+  url: "https://hexagonmath.org/2612.05921v1"

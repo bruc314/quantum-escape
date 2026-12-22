@@ -9,7 +9,7 @@
 Artefacts for "What Does It Mean for a Quantum Particle to Escape?" by Bruce A. Bassett (18 December 2026):  
 <ul>
   <li><a href="What_Does_It_Mean_for_a_Quantum_Particle_to_Escape_FINAL.pdf">Paper (pdf)</a></li>
-  <li> [Hexagon preprint](https://hexagonmath.org/2612.05921v1) </li>
+  <li> Hexagon preprint - https://hexagonmath.org/2612.05921v1 </li>
   <li><a href = "Quantum_Transport_Research_Artefacts_v003.zip"> Research code artefacts (zip)</a> </li>
 </ul>
 
@@ -21,7 +21,7 @@ Artefacts for "What Does It Mean for a Quantum Particle to Escape?" by Bruce A. 
   <li><a href="quantum-escape-III-public.zip"> Lean proof of theorem III (zip) </a></li>
 </ul>
 
-## Five results
+# Five Theorems
 
 | Theorem | What the paper proves | Proof |
 |---|---|---|

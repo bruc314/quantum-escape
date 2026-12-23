@@ -17,8 +17,8 @@ Artefacts for "What Does It Mean for a Quantum Particle to Escape?" by Bruce A. 
 # Lean Proofs 
 <ul>
   <li><a href="quantum-escape-I-public.zip"> Lean proof of theorem I (zip) </a> - independent validation <a href="https://isitsolved.com/lean/receipts/3547130f8437">here</a></li>
-  <li><a href="quantum-escape-II-public.zip"> Lean proof of theorem II (zip) </a>  - independent validation <a href=" ">here</a></li>
-  <li><a href="quantum-escape-III-public.zip"> Lean proof of theorem III (zip) </a>  - independent validation <a href=" ">here</a></li>
+  <li><a href="quantum-escape-II-public.zip"> Lean proof of theorem II (zip) </a>  - independent validation <a href="https://isitsolved.com/lean/receipts/bc8379ae0c4b">here</a></li>
+  <li><a href="quantum-escape-III-public.zip"> Lean proof of theorem III (zip) </a>  - independent validation <a href="https://isitsolved.com/lean/receipts/4158cca2a11e?utm_source=chatgpt.com">here</a></li>
 </ul>
 
 # Five Theorems
